@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yu-Shan Huang | Personal Card</title>
+  <meta name="description" content="黃郁珊的雙語個人電子名片。">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Yu-Shan Huang home">
+      <span class="brand-mark">YS</span>
+      <span data-i18n="brand">黃郁珊</span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#work" data-i18n="navWork">事蹟</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="pill-button" id="lang-toggle" type="button" aria-label="Switch language">
+        <span data-i18n="langButton">EN</span>
+      </button>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">
+        <span class="theme-dot" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="heroEyebrow">互動設計師 / 產品思考者</p>
+        <h1 data-i18n="heroTitle">黃郁珊，把複雜想法整理成清楚、舒服的數位體驗。</h1>
+        <p class="hero-lead" data-i18n="heroLead">
+          我專注於介面設計、互動原型與資料敘事，喜歡用簡潔的畫面讓重點自然被看見。
+        </p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#contact" data-i18n="heroCta">聯絡我</a>
+          <a class="text-link" href="#work" data-i18n="heroAlt">查看事蹟</a>
+        </div>
+      </div>
+
+      <div class="profile-card" aria-label="Personal profile card">
+        <div class="avatar">
+          <svg viewBox="0 0 220 220" role="img" aria-label="Yu-Shan Huang portrait illustration">
+            <rect width="220" height="220" rx="44" fill="#eef6ff"/>
+            <circle cx="110" cy="112" r="78" fill="#ffffff"/>
+            <path d="M49 196c11-45 36-69 61-69s50 24 61 69H49Z" fill="#e9a9bb"/>
+            <ellipse cx="110" cy="92" rx="39" ry="45" fill="#f3c6a8"/>
+            <path d="M65 91c2-38 25-63 60-63 32 0 54 23 57 59-18 2-38-8-55-26-16 21-37 31-62 30Z" fill="#38283a"/>
+            <path d="M67 90c-10 29-8 64 8 84 11-14 14-36 8-61-5-9-10-17-16-23Z" fill="#38283a"/>
+            <path d="M151 90c8 28 6 62-7 82-10-13-13-35-7-59 4-9 9-17 14-23Z" fill="#38283a"/>
+            <circle cx="95" cy="93" r="4" fill="#293347"/>
+            <circle cx="125" cy="93" r="4" fill="#293347"/>
+            <path d="M95 111c8 8 22 8 30 0" stroke="#9b5c58" stroke-width="5" stroke-linecap="round" fill="none"/>
+            <path d="M80 78c14-11 31-15 48-11" stroke="#6b4a64" stroke-width="5" stroke-linecap="round" fill="none"/>
+          </svg>
+        </div>
+        <div class="profile-info">
+          <p data-i18n="cardLabel">目前狀態</p>
+          <strong data-i18n="cardTitle">接受產品設計與網站合作邀約</strong>
+        </div>
+        <div class="quick-stats">
+          <div>
+            <span data-counter="42">0</span>
+            <small data-i18n="statProjects">專案</small>
+          </div>
+          <div>
+            <span data-counter="18">0</span>
+            <small data-i18n="statTalks">演講</small>
+          </div>
+          <div>
+            <span data-counter="7">0</span>
+            <small data-i18n="statYears">年經驗</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="aboutEyebrow">ABOUT</p>
+        <h2 data-i18n="aboutTitle">關於我</h2>
+      </div>
+      <div class="about-layout">
+        <article class="panel">
+          <h3 data-i18n="aboutIntroTitle">簡介</h3>
+          <p data-i18n="aboutIntro">
+            黃郁珊是一位虛構的互動設計師，擅長把使用者研究、品牌語氣與前端原型整合成清楚的產品方向。
+          </p>
+        </article>
+        <article class="panel">
+          <h3 data-i18n="traitsTitle">興趣</h3>
+          <div class="tag-cloud">
+            <span data-i18n="traitOne">城市散步</span>
+            <span data-i18n="traitTwo">攝影</span>
+            <span data-i18n="traitThree">咖啡</span>
+            <span data-i18n="traitFour">互動原型</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section work" id="work">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="workEyebrow">MILESTONES</p>
+        <h2 data-i18n="workTitle">事蹟</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <span>2026</span>
+          <h3 data-i18n="storyOneTitle">城市資料儀表板設計</h3>
+          <p data-i18n="storyOneText">替虛構城市團隊設計即時資料平台，讓交通、天氣與民眾回饋能被快速理解。</p>
+        </article>
+        <article class="timeline-item">
+          <span>2025</span>
+          <h3 data-i18n="storyTwoTitle">成立 Lumen Lab</h3>
+          <p data-i18n="storyTwoText">每月發表小型網頁實驗，探索動態介面、聲音互動與 AI 輔助創作。</p>
+        </article>
+        <article class="timeline-item">
+          <span>2024</span>
+          <h3 data-i18n="storyThreeTitle">公益互動簡報</h3>
+          <p data-i18n="storyThreeText">將長篇研究資料整理成可互動的故事，協助提案更清楚傳達影響力。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-card panel">
+        <div>
+          <p class="eyebrow" data-i18n="contactEyebrow">CONTACT</p>
+          <h2 data-i18n="contactTitle">聯絡我</h2>
+          <p data-i18n="contactText">歡迎透過 Email 或社群和我聊聊產品、設計、網站與新的合作可能。</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:hello@yushan-huang.fake">hello@yushan-huang.fake</a>
+          <a href="#">Instagram / @yushan.design</a>
+          <a href="#">LinkedIn / yushan-huang</a>
+          <a href="#">GitHub / yushan-lab</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
